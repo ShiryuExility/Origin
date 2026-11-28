@@ -1,0 +1,21 @@
+name: build
+on:
+  push: { branches: [main] }
+  workflow_dispatch: {}
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: mymindstorm/setup-emsdk@v14
+      - run: bash build.sh
+      - name: Tes asap (engine native + pack)
+        run: |
+          g++ -O2 -std=c++17 engine.cpp -o build/sgtest
+          echo "halo" | build/sgtest packs/base.sgp 2>/dev/null | grep -q "Singularity"
+          echo "asdfgh" | build/sgtest packs/base.sgp 2>/dev/null | grep -q "belum"
+          head -c 100 packs/base.sgp > build/bad.sgp
+          build/sgtest build/bad.sgp 2>&1 </dev/null | grep -q "rusak"
+      - uses: actions/upload-artifact@v4
+        with: { name: singularity, path: dist/singularity.html }
+        
