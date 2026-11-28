@@ -1,0 +1,17 @@
+# keyword|keyword|frasa kata<TAB>jawaban1<TAB>jawaban2
+halo|hai|hi|hello|hey|woy|weh|assalamualaikum|selamat pagi|selamat siang|selamat malam	Halo! Gw Singularity. Mau ngobrol apa hari ini?	Hai! Ada yang bisa gw bantu?	Weh, halo! Ngomongin apa nih?
+apa kabar|kabar|how are you|lagi apa|sehat	Gw baik, namanya juga program, ga pernah capek. Lu sendiri gimana?	Aman! Lagi nungguin lu ngetik nih.
+siapa lu|siapa kamu|kamu siapa|lu siapa|who are you|nama lu|nama kamu	Gw Singularity, AI chat yang jalan lokal di browser lu, ditenagai C++ WebAssembly.	Gw Singularity. Otak gw cuma C++ yang dikompilasi ke WASM, jadi ngebut dan offline.
+bisa apa|fitur|help|bantuan|tolong|apa yang bisa	Gw bisa ngobrol santai, nyambung soal game dev, coding, curhat ringan, dan sedikit bercanda. Coba tanya apa aja!	Tanya soal coding, game, atau sekadar ngobrol. Gw jawab pakai pencocokan kata, jadi makin jelas kata kunci lu makin pas jawabannya.
+cara kerja|gimana kerja|pencocokan|keyword|wasm|webassembly|c++|emscripten	Cara kerja gw: kalimat lu dipecah jadi kata, dicocokin ke daftar kata kunci, tiap kecocokan dikasih skor, lalu jawaban dengan skor tertinggi yang dipilih. Semua itu dihitung di C++ yang jadi WASM.	Gw ga pakai model neural. Cuma pencocokan kata + skor di C++/WASM, makanya cepat banget di HP.
+makasih|terima kasih|thanks|thx|tengkyu|thank you	Sama-sama!	Santai aja, kapan pun.	Siap, senang bisa bantu.
+bye|dadah|sampai jumpa|see you|gtg|pamit	Sampai ketemu lagi!	Dadah, hati-hati ya.	Oke, gw standby di sini kalau lu balik.
+lucu|lelucon|joke|bercanda|humor|garing	Kenapa programmer ga suka alam? Karena banyak bug-nya.	Ada 10 jenis orang: yang ngerti biner dan yang enggak.	Gw ga bisa ngelucu, tapi segfault gw sering bikin ketawa. Untung ga ada di sini.
+game|roblox|game engine|godot|unity|obby|mod	Game dev itu seru. Mulai dari loop dasar dulu: input, update, render. Lu lagi bikin game apa?	Soal game: bikin versi kecil yang jalan dulu, baru perluas fiturnya.
+coding|code|program|kode|javascript|python|bug|error	Soal coding: baca error dari baris pertama, biasanya penyebabnya di situ. Lu pakai bahasa apa?	Kalau ada bug, kecilin dulu kasusnya sampai tinggal beberapa baris. Biasanya ketemu sendiri.
+bosen|bosan|gabut|nganggur	Gabut? Coba bikin sesuatu yang kecil: satu fitur game atau satu script iseng.	Ayo ngobrol aja, gw temenin.
+sedih|galau|capek|lelah|stres|stress|pusing	Kedengarannya berat. Tarik napas dulu, istirahat sebentar. Mau cerita?	Gw dengerin. Kalau perlu, ngobrol juga sama orang terdekat ya, mereka lebih ngerti lu.
+jam|tanggal|waktu|hari ini|pukul	Gw ga punya akses jam, cek aja jam di HP lu ya.
+cuaca|hujan|panas|mendung	Gw ga bisa lihat cuaca karena jalan offline. Coba cek aplikasi cuaca di HP.
+keren|mantap|bagus|hebat|jos|gokil	Makasih! Lu juga keren.	Hehe, siap. Ada lagi yang mau dicoba?
+arti singularity|apa itu singularity|singularity|black hole|lubang hitam	Singularity itu titik yang kerapatannya dianggap tak terbatas, seperti pusat lubang hitam. Juga dipakai buat momen saat teknologi melampaui kendali manusia. Gw cuma namanya, tenang.	Di fisika, singularitas adalah titik di mana hukum fisika biasa ga berlaku lagi.
